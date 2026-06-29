@@ -1,0 +1,363 @@
+canonical_identifier: bkk:krp/KR3er099/v1
+canonical_location: https://kanripo.org/bkk/KR3er099/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 醫學體用
+  identifiers:
+    krp: KR3er099
+  tags:
+    kr-categories: KR3er
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3er099.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3er099_000.yaml, hash: 'sha256:9cfb4e1d92653418d8cbcb684956698203e663ec474e9c99cafce0fbc6ff87d9'}
+  - {seq: 1, filename: KR3er099_001.yaml, hash: 'sha256:3578b8b9466609ffffd74832560c3c36377e199e688bb64a932da6355c5058b7'}
+  - {seq: 2, filename: KR3er099_002.yaml, hash: 'sha256:c74677864c0172c9c858ceb40f30e89e23e03462268a5df283350b4a564d1de3'}
+  - {seq: 3, filename: KR3er099_003.yaml, hash: 'sha256:e1a43510416a44d83482b862f79a1a04e801ba12b8c8e6e2ad87a1fa83d76c7f'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3er099_000.markers.yaml, hash: 'sha256:7da51086ea56ca0dedfda4fa70b06a48e405adae0b36d33bab37ed8c3b500c93'}
+  - {seq: 1, role: markers, filename: assets/KR3er099_001.markers.yaml, hash: 'sha256:0b2db13c7aac62b722901eb82c7b0947357c1a90f41f0216a2b4a7356ba299de'}
+  - {seq: 2, role: markers, filename: assets/KR3er099_002.markers.yaml, hash: 'sha256:7faf5c248e5eece389da7629fb8d27915be6cc2a27df65a6d3b179829b850289'}
+  - {seq: 3, role: markers, filename: assets/KR3er099_003.markers.yaml, hash: 'sha256:c99253264a6346c9d9666c839c1cdb78ca5dba410952c7526079e11282377f2a'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3er099_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 261
+  label: 弁言
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3er099_jc_001-d3.h1s1
+    span:
+    - body
+    - 0
+    - 4006
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3er099_jc_001-d3d2
+    span:
+    - body
+    - 2
+    - 2639
+  label: 三消症論治並方義
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er099_jc_001-d3d3
+    span:
+    - body
+    - 2639
+    - 4006
+  label: 水腫膚脹論治井方義
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er099_jc_002-d4.h1s1
+    span:
+    - body
+    - 0
+    - 15161
+  label: 卷中
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3er099_jc_002-d4d2
+    span:
+    - body
+    - 2
+    - 740
+  label: 論濕溫化熱證治
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er099_jc_002-d4d3
+    span:
+    - body
+    - 740
+    - 4217
+  label: 秋燥時氣傷肺證治井方論
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er099_jc_002-d4d4
+    span:
+    - body
+    - 4217
+    - 5038
+  label: 吐血論治
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er099_jc_002-d4d5
+    span:
+    - body
+    - 5038
+    - 6142
+  label: 虛損勞瘵論治
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er099_jc_002-d4d6
+    span:
+    - body
+    - 6142
+    - 7334
+  label: 癍疹痧㾦五種分別論治
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er099_jc_002-d4d7
+    span:
+    - body
+    - 7334
+    - 7836
+  label: 論猝中口眼喎斜不能語言痰涎上壅
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er099_jc_002-d4d8
+    span:
+    - body
+    - 7836
+    - 8634
+  label: 論虛勞咳血形瘦便溏
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er099_jc_002-d4d9
+    span:
+    - body
+    - 8634
+    - 9840
+  label: 論氣鼓胸滿腹脹青筋外露
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er099_jc_002-d4d10
+    span:
+    - body
+    - 9840
+    - 11095
+  label: 論噎膈礙食肌瘦二便不利
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er099_jc_002-d4d11
+    span:
+    - body
+    - 11095
+    - 11968
+  label: 論冬溫風燥釀痰咳嗽
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er099_jc_002-d4d12
+    span:
+    - body
+    - 11968
+    - 12806
+  label: 論春溫熱入心營神昏譫語紅疹隱約
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er099_jc_002-d4d13
+    span:
+    - body
+    - 12806
+    - 13661
+  label: 論中暑熱入心包壯熱神昏不語邪竄三焦激動肝風
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er099_jc_002-d4d14
+    span:
+    - body
+    - 13661
+    - 14359
+  label: 論濕溫身熱惡寒體重胸悶關節疼痛
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er099_jc_002-d4d15
+    span:
+    - body
+    - 14359
+    - 15161
+  label: 論秋燥寒熱氣液受傷之候
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3er099_jc_003-d5.h1s1
+    span:
+    - body
+    - 0
+    - 6785
+  label: 卷下
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3er099_jc_003-d5d2
+    span:
+    - body
+    - 2
+    - 894
+  label: 論寒飲咳嗽遇寒氣喘頻發
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3er099_jc_003-d5d3
+    span:
+    - body
+    - 894
+    - 1924
+  label: 論熱痰咳嗽氣喘自汗觸勞而發
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3er099_jc_003-d5d4
+    span:
+    - body
+    - 1924
+    - 2909
+  label: 論喉痹咽爛紅腫結痛身發丹疹痰涎上壅
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3er099_jc_003-d5d5
+    span:
+    - body
+    - 2909
+    - 3783
+  label: 論目痰神蒙通宵不寐得之驚恐
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3er099_jc_003-d5d6
+    span:
+    - body
+    - 3783
+    - 4225
+  label: 論肝氣犯胄脘痛嘔吐酸水
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3er099_jc_003-d5d7
+    span:
+    - body
+    - 4225
+    - 4835
+  label: 暑瘧與寒瘧所因不同見證亦異治法當何區別試詳論之
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3er099_jc_003-d5d8
+    span:
+    - body
+    - 4835
+    - 5227
+  label: 暑濕熱痢傷於何經應何見症將何法施治試詳論之
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3er099_jc_003-d5d9
+    span:
+    - body
+    - 5227
+    - 5550
+  label: 寒濕泄瀉傷於何經以何藥施治試詳論之
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3er099_jc_003-d5d10
+    span:
+    - body
+    - 5550
+    - 5995
+  label: 肝火沖肺當見何證何脈將何藥施治試詳述之
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3er099_jc_003-d5d11
+    span:
+    - body
+    - 5995
+    - 6227
+  label: 濕霍亂病起何因當見何症何脈將何法施治試詳論之
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3er099_jc_003-d5d12
+    span:
+    - body
+    - 6227
+    - 6408
+  label: 治熱呃驗案
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3er099_jc_003-d5d13
+    span:
+    - body
+    - 6408
+    - 6415
+  label: 訂正素問脈位圖
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3er099_jc_003-d5d14
+    span:
+    - body
+    - 6415
+    - 6785
+  label: 訂正素問脈要精微論一則備考錄金鑑
+  type: section
+  level: 2
+hash: sha256:56cabb9a1bc348b6fd86612009df93ec759efb77daa9fa166fc6fc78c3d1427b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

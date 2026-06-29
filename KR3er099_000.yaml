@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR3er099/jc/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 辨言歐西醫學分為二派一則專門研究學理以期發明新法一則專門連用成法不必盡明學理以言中醫何獨不然著書者每不能治病治病者每不能著書惟吾國事事無共同的研究所謂閉門造車不合時宜著作家發明之學說恆與事實不相符合是故中醫今古載籍雖可汗牛允棟而欲期法法經驗方方見效者恐無幾焉業師王香岩先牛博覽群書得其精髓行道武林垂四十年蓋合學理經驗而為一也曾將平生心得屢試輒效之方命同硯諸子筆述成書都二十餘篇縱一麟半爪全豹未窺但說理之精到處方之恰當典近日盛行之衷中參西録無二致也爰録副本郵視裘公請其編入三三醫書以供同好云民國十三年十二月中旬受業沈仲圭謹書
+  hash: sha256:f3e3ae7970ce7fcde4e3b0d33c81070199fc431e6c863570c34803d0dc12b45e
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3er099_jc_000-d2.h1s1}
+metadata:
+  title: 醫學體用
+  edition:
+    short: jc
+  source:
+    repository: tls-texts
+    path: data/tls/KR3er099.xml
+hash: sha256:9cfb4e1d92653418d8cbcb684956698203e663ec474e9c99cafce0fbc6ff87d9

@@ -1,0 +1,14 @@
+canonical_identifier: bkk:krp/KR3er099/bkk/v1/markers/0
+seq: 0
+markers:
+  front: []
+  body:
+  - {type: substitution, offset: 0, original: 弁, replacement: 辨, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4457}}
+  - {type: xml-element, offset: 2, content: '', id: KR3er099_jc_000-d2p2, name: p, role: open, attrs: {'xml:id': KR3er099_jc_000-d2p2}}
+  - {type: 'tls:seg', offset: 2, content: '', id: KR3er099_jc_000-d2.p2s1}
+  - {type: substitution, offset: 138, original: 群, replacement: 群, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4365}}
+  - {type: substitution, offset: 218, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4560}}
+  - {type: substitution, offset: 224, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4560}}
+  - {type: xml-element, offset: 261, content: '', id: KR3er099_jc_000-d2p2_end, name: p, role: close, attrs: {'xml:id': KR3er099_jc_000-d2p2}}
+  back: []
+hash: sha256:7da51086ea56ca0dedfda4fa70b06a48e405adae0b36d33bab37ed8c3b500c93

@@ -1,0 +1,10 @@
+canonical_identifier: bkk:krp/KR3er099/jc/v1/markers/0
+seq: 0
+markers:
+  front: []
+  body:
+  - {type: xml-element, offset: 2, content: '', id: KR3er099_jc_000-d2p2, name: p, role: open, attrs: {'xml:id': KR3er099_jc_000-d2p2}}
+  - {type: 'tls:seg', offset: 2, content: '', id: KR3er099_jc_000-d2.p2s1}
+  - {type: xml-element, offset: 261, content: '', id: KR3er099_jc_000-d2p2_end, name: p, role: close, attrs: {'xml:id': KR3er099_jc_000-d2p2}}
+  back: []
+hash: sha256:9b027c5e4bedbc81b84fda9cbc47188d7c0a8e64af025537c26f984742c2df42
