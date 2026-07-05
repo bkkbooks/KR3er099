@@ -17,15 +17,15 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3er099_000.yaml, hash: 'sha256:9cfb4e1d92653418d8cbcb684956698203e663ec474e9c99cafce0fbc6ff87d9'}
-  - {seq: 1, filename: KR3er099_001.yaml, hash: 'sha256:3578b8b9466609ffffd74832560c3c36377e199e688bb64a932da6355c5058b7'}
-  - {seq: 2, filename: KR3er099_002.yaml, hash: 'sha256:c74677864c0172c9c858ceb40f30e89e23e03462268a5df283350b4a564d1de3'}
-  - {seq: 3, filename: KR3er099_003.yaml, hash: 'sha256:e1a43510416a44d83482b862f79a1a04e801ba12b8c8e6e2ad87a1fa83d76c7f'}
+  - {seq: 0, filename: KR3er099_000.yaml, hash: 'sha256:d78b10b82c679756e4fffed97203dce2c5960bff2083847d85be28708ed9799e'}
+  - {seq: 1, filename: KR3er099_001.yaml, hash: 'sha256:4ee5c97c46e9c68bc2438ec8d8123850646c8a2e9de1bef446a6b72516ebd8ee'}
+  - {seq: 2, filename: KR3er099_002.yaml, hash: 'sha256:e5836ce68d8c8507eb992fc6b5fae492932f45c3c3cba5bf100c5093421ae400'}
+  - {seq: 3, filename: KR3er099_003.yaml, hash: 'sha256:bd37691d11d59db2c3656fab46023fad2138ffd46d5c6a92203de247ed362a6f'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3er099_000.markers.yaml, hash: 'sha256:7da51086ea56ca0dedfda4fa70b06a48e405adae0b36d33bab37ed8c3b500c93'}
-  - {seq: 1, role: markers, filename: assets/KR3er099_001.markers.yaml, hash: 'sha256:0b2db13c7aac62b722901eb82c7b0947357c1a90f41f0216a2b4a7356ba299de'}
-  - {seq: 2, role: markers, filename: assets/KR3er099_002.markers.yaml, hash: 'sha256:7faf5c248e5eece389da7629fb8d27915be6cc2a27df65a6d3b179829b850289'}
-  - {seq: 3, role: markers, filename: assets/KR3er099_003.markers.yaml, hash: 'sha256:c99253264a6346c9d9666c839c1cdb78ca5dba410952c7526079e11282377f2a'}
+  - {seq: 0, role: markers, filename: assets/KR3er099_000.markers.yaml, hash: 'sha256:91bb546cbbb39429f45ec21931e1951ff60cefd84b27365a70dcf0242f3e4e39'}
+  - {seq: 1, role: markers, filename: assets/KR3er099_001.markers.yaml, hash: 'sha256:c9bf3ffffca49997c3968d9a732690fb0cb9407f0aa2f6178b6d5b782ff1bc74'}
+  - {seq: 2, role: markers, filename: assets/KR3er099_002.markers.yaml, hash: 'sha256:bb07e7f58d0b742d79b2d79a6bef325852c948184243b17890aa01bea799e92c'}
+  - {seq: 3, role: markers, filename: assets/KR3er099_003.markers.yaml, hash: 'sha256:f76ac83623f80c9d882c5acd09b80ba5dceafb84d75e2d99b05b6a2d4e06341b'}
 table_of_contents:
 - ref:
     seq: 0
@@ -357,7 +357,4 @@ table_of_contents:
   label: 訂正素問脈要精微論一則備考錄金鑑
   type: section
   level: 2
-hash: sha256:56cabb9a1bc348b6fd86612009df93ec759efb77daa9fa166fc6fc78c3d1427b
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:c9f35406a965e7e69158967491586ce43bac19fe5eb7964128e6d5d8473a440c

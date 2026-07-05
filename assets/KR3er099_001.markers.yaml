@@ -14,7 +14,6 @@ markers:
   - {type: punctuation, offset: 608, content: ), id: KR3er099_jc_001-bkkpn4}
   - {type: punctuation, offset: 930, content: (, id: KR3er099_jc_001-bkkpn5}
   - {type: punctuation, offset: 932, content: ), id: KR3er099_jc_001-bkkpn6}
-  - {type: substitution, offset: 1363, original: 秘, replacement: 祕, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4452}}
   - {type: punctuation, offset: 1404, content: (, id: KR3er099_jc_001-bkkpn7}
   - {type: punctuation, offset: 1406, content: ), id: KR3er099_jc_001-bkkpn8}
   - {type: xml-element, offset: 1418, content: '', id: KR3er099_jc_001-d3.d2p4_end, name: p, role: close, attrs: {'xml:id': KR3er099_jc_001-d3.d2p4}}
@@ -67,7 +66,6 @@ markers:
   - {type: xml-element, offset: 2639, content: '', id: KR3er099_jc_001-d3.d2p16_end, name: p, role: close, attrs: {'xml:id': KR3er099_jc_001-d3.d2p16}}
   - {type: xml-element, offset: 2648, content: '', id: KR3er099_jc_001-d3.d3p2, name: p, role: open, attrs: {'xml:id': KR3er099_jc_001-d3.d3p2}}
   - {type: 'tls:seg', offset: 2648, content: '', id: KR3er099_jc_001-d3.d3.p2s1}
-  - {type: substitution, offset: 2986, original: 氾, replacement: 泛, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0393}}
   - {type: xml-element, offset: 3196, content: '', id: KR3er099_jc_001-d3.d3p2_end, name: p, role: close, attrs: {'xml:id': KR3er099_jc_001-d3.d3p2}}
   - {type: xml-element, offset: 3196, content: '', id: KR3er099_jc_001-d3.d3p4, name: p, role: open, attrs: {'xml:id': KR3er099_jc_001-d3.d3p4}}
   - {type: 'tls:seg', offset: 3196, content: '', id: KR3er099_jc_001-d3.d3.p4s1}
@@ -86,12 +84,6 @@ markers:
   - {type: xml-element, offset: 3239, content: '', id: KR3er099_jc_001-d3.d3p4_end, name: p, role: close, attrs: {'xml:id': KR3er099_jc_001-d3.d3p4}}
   - {type: xml-element, offset: 3239, content: '', id: KR3er099_jc_001-d3.d3p6, name: p, role: open, attrs: {'xml:id': KR3er099_jc_001-d3.d3p6}}
   - {type: 'tls:seg', offset: 3239, content: '', id: KR3er099_jc_001-d3.d3.p6s1}
-  - {type: substitution, offset: 3309, original: 氾, replacement: 泛, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0393}}
-  - {type: substitution, offset: 3437, original: 氾, replacement: 泛, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0393}}
-  - {type: substitution, offset: 3737, original: 啟, replacement: 啓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0402}}
-  - {type: substitution, offset: 3762, original: 啟, replacement: 啓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0402}}
-  - {type: substitution, offset: 3985, original: 齋, replacement: 齊, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3904}}
-  - {type: substitution, offset: 3997, original: 岳, replacement: 嶽, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4348}}
   - {type: xml-element, offset: 4006, content: '', id: KR3er099_jc_001-d3.d3p6_end, name: p, role: close, attrs: {'xml:id': KR3er099_jc_001-d3.d3p6}}
   back: []
-hash: sha256:0b2db13c7aac62b722901eb82c7b0947357c1a90f41f0216a2b4a7356ba299de
+hash: sha256:c9bf3ffffca49997c3968d9a732690fb0cb9407f0aa2f6178b6d5b782ff1bc74
