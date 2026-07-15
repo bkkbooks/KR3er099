@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3er099/v1
 canonical_location: https://kanripo.org/bkk/KR3er099/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 醫學體用
   identifiers:
@@ -17,15 +17,15 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3er099_000.yaml, hash: 'sha256:d78b10b82c679756e4fffed97203dce2c5960bff2083847d85be28708ed9799e'}
-  - {seq: 1, filename: KR3er099_001.yaml, hash: 'sha256:4ee5c97c46e9c68bc2438ec8d8123850646c8a2e9de1bef446a6b72516ebd8ee'}
-  - {seq: 2, filename: KR3er099_002.yaml, hash: 'sha256:e5836ce68d8c8507eb992fc6b5fae492932f45c3c3cba5bf100c5093421ae400'}
-  - {seq: 3, filename: KR3er099_003.yaml, hash: 'sha256:bd37691d11d59db2c3656fab46023fad2138ffd46d5c6a92203de247ed362a6f'}
+  - {seq: 0, filename: KR3er099_000.yaml, hash: 'sha256:af74da03ca7667261b6c9ec6a1b58641a3c6769480824e2801a96e049b3b8cf0'}
+  - {seq: 1, filename: KR3er099_001.yaml, hash: 'sha256:0b8c23d62dda6cde0755758aa4933f65e46b45bcbb79af50702f37b169bea362'}
+  - {seq: 2, filename: KR3er099_002.yaml, hash: 'sha256:1e6510258898a2ef3dad1cafe8c12385d88316d67576a34f8cbfe70212116cae'}
+  - {seq: 3, filename: KR3er099_003.yaml, hash: 'sha256:05ed0084cba6deaf876a145040068b0d32ef5034fb1ee268923ac0afa30ad30c'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3er099_000.markers.yaml, hash: 'sha256:91bb546cbbb39429f45ec21931e1951ff60cefd84b27365a70dcf0242f3e4e39'}
-  - {seq: 1, role: markers, filename: assets/KR3er099_001.markers.yaml, hash: 'sha256:c9bf3ffffca49997c3968d9a732690fb0cb9407f0aa2f6178b6d5b782ff1bc74'}
-  - {seq: 2, role: markers, filename: assets/KR3er099_002.markers.yaml, hash: 'sha256:bb07e7f58d0b742d79b2d79a6bef325852c948184243b17890aa01bea799e92c'}
-  - {seq: 3, role: markers, filename: assets/KR3er099_003.markers.yaml, hash: 'sha256:f76ac83623f80c9d882c5acd09b80ba5dceafb84d75e2d99b05b6a2d4e06341b'}
+  - {seq: 0, role: markers, filename: assets/KR3er099_000.markers.yaml, hash: 'sha256:b54e7ba2fd1f1343934527745bd8b6c7c5a6f09ddf3a3de4971b3b0d83202ab7'}
+  - {seq: 1, role: markers, filename: assets/KR3er099_001.markers.yaml, hash: 'sha256:11bab9b6b6028498ed25321b4c91ede747d0267138bf641002b3556ce6d57056'}
+  - {seq: 2, role: markers, filename: assets/KR3er099_002.markers.yaml, hash: 'sha256:68b6ad10bfa894772835ac8cb0ad8c3ff236502e07028ba10ff2d670dafe7212'}
+  - {seq: 3, role: markers, filename: assets/KR3er099_003.markers.yaml, hash: 'sha256:e97c38cffe9f751b232daa46214c3fb61a3258d6a5d68ca79b640ea1dbb6f8fb'}
 table_of_contents:
 - ref:
     seq: 0
@@ -357,4 +357,7 @@ table_of_contents:
   label: 訂正素問脈要精微論一則備考錄金鑑
   type: section
   level: 2
-hash: sha256:c9f35406a965e7e69158967491586ce43bac19fe5eb7964128e6d5d8473a440c
+hash: sha256:38608d25f2cab32c51a9819ab10deeaae86f5f2235a690707f5adfb5f56b1e42
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
