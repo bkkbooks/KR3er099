@@ -269,6 +269,7 @@ markers:
   - {type: xml-element, offset: 6232, content: '', id: KR3er099_jc_003-d5.d12p2, name: p, role: open, attrs: {'xml:id': KR3er099_jc_003-d5.d12p2}}
   - {type: 'tls:seg', offset: 6232, content: '', id: KR3er099_jc_003-d5.d12.p2s1}
   - {type: punctuation, offset: 6234, content: (, id: KR3er099_jc_003-bkkpn14}
+  - {type: voice, offset: 6234, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 6236, content: ), id: KR3er099_jc_003-bkkpn15}
   - {type: substitution, offset: 6247, original: 呃, replacement: 厄, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20189}}
   - {type: substitution, offset: 6248, original: 呃, replacement: 厄, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20189}}
@@ -293,6 +294,7 @@ markers:
   - {type: xml-element, offset: 6300, content: '', id: KR3er099_jc_003-d5.d12p8, name: p, role: open, attrs: {'xml:id': KR3er099_jc_003-d5.d12p8}}
   - {type: 'tls:seg', offset: 6300, content: '', id: KR3er099_jc_003-d5.d12.p8s1}
   - {type: punctuation, offset: 6302, content: (, id: KR3er099_jc_003-bkkpn16}
+  - {type: voice, offset: 6302, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 6304, content: ), id: KR3er099_jc_003-bkkpn17}
   - {type: substitution, offset: 6333, original: 呃, replacement: 厄, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20189}}
   - {type: xml-element, offset: 6357, content: '', id: KR3er099_jc_003-d5.d12p8_end, name: p, role: close, attrs: {'xml:id': KR3er099_jc_003-d5.d12p8}}
@@ -324,4 +326,4 @@ markers:
   - {type: substitution, offset: 6617, original: 說, replacement: 説, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19811}}
   - {type: xml-element, offset: 6785, content: '', id: KR3er099_jc_003-d5.d14p4_end, name: p, role: close, attrs: {'xml:id': KR3er099_jc_003-d5.d14p4}}
   back: []
-hash: sha256:e97c38cffe9f751b232daa46214c3fb61a3258d6a5d68ca79b640ea1dbb6f8fb
+hash: sha256:0bae7eb0c5ea9fe1d85d1bbcd2edfe029e368eac98c284b242e823458503bc27
